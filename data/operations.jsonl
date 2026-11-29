@@ -448,3 +448,5 @@
 {"at": "2026-11-28T08:03:15.546075+00:00", "details": {"bootstrapped": "0", "message_id": "208", "published": "1"}, "event": "auto_publish", "result": "ok"}
 {"at": "2026-11-28T20:18:25.889617+00:00", "details": {"audited": "11", "collected": "0", "corrected": "0", "review_slots": "1", "summaries_translated": "0", "translated": "0"}, "event": "review_pipeline", "result": "ok"}
 {"at": "2026-11-28T20:18:27.630488+00:00", "details": {"bootstrapped": "0", "message_id": "209", "published": "1"}, "event": "auto_publish", "result": "ok"}
+{"at": "2026-11-29T07:41:34.863189+00:00", "details": {"audited": "11", "collected": "1", "corrected": "0", "review_slots": "2", "summaries_translated": "1", "translated": "1"}, "event": "review_pipeline", "result": "ok"}
+{"at": "2026-11-29T07:41:35.895117+00:00", "details": {"bootstrapped": "0", "message_id": "210", "published": "1"}, "event": "auto_publish", "result": "ok"}
