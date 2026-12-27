@@ -536,3 +536,5 @@
 {"at": "2026-12-26T13:26:48.615068+00:00", "details": {"bootstrapped": "0", "message_id": "252", "published": "1"}, "event": "auto_publish", "result": "ok"}
 {"at": "2026-12-26T22:02:55.883317+00:00", "details": {"audited": "11", "collected": "0", "corrected": "0", "review_slots": "1", "summaries_translated": "0", "translated": "0"}, "event": "review_pipeline", "result": "ok"}
 {"at": "2026-12-26T22:02:57.008218+00:00", "details": {"bootstrapped": "0", "message_id": "253", "published": "1"}, "event": "auto_publish", "result": "ok"}
+{"at": "2026-12-27T05:59:42.562881+00:00", "details": {"audited": "10", "collected": "0", "corrected": "0", "review_slots": "2", "summaries_translated": "0", "translated": "0"}, "event": "review_pipeline", "result": "ok"}
+{"at": "2026-12-27T05:59:43.571516+00:00", "details": {"bootstrapped": "0", "message_id": "254", "published": "1"}, "event": "auto_publish", "result": "ok"}
